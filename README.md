@@ -185,6 +185,7 @@
 
 ## PHP 
 
+- [Fronx-Team/laravel-permission-migrations](https://github.com/Fronx-Team/laravel-permission-migrations) - 
 - [cweagans/composer-patches](https://github.com/cweagans/composer-patches) - Simple patches plugin for Composer
 - [filamentphp/filament](https://github.com/filamentphp/filament) - An open-source framework for building polished, maintainable business software with Laravel.
 - [filamentphp/tables](https://github.com/filamentphp/tables) - [READ ONLY] Subtree split of the Filament Table Builder (see filamentphp/filament)
