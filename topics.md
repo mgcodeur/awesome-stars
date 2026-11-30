@@ -118,7 +118,6 @@
 - [software](#software)
 - [sql](#sql)
 - [sqlite](#sqlite)
-- [static-site-generator](#static-site-generator)
 - [storybook](#storybook)
 - [svelte](#svelte)
 - [symfony](#symfony)
@@ -828,6 +827,7 @@
 
 ## others 
 
+- [Fronx-Team/laravel-permission-migrations](https://github.com/Fronx-Team/laravel-permission-migrations) - 
 - [Kuina-UI/docs](https://github.com/Kuina-UI/docs) - Documentation for Kuina UI, the free, open-source Vue component library
 - [Kuina-UI/vue](https://github.com/Kuina-UI/vue) - Free, open-source Vue component library built with Tailwind CSS v4, in light and dark themes
 - [filamentphp/tables](https://github.com/filamentphp/tables) - [READ ONLY] Subtree split of the Filament Table Builder (see filamentphp/filament)
@@ -1131,11 +1131,6 @@
 ## sqlite 
 
 - [chartdb/chartdb](https://github.com/chartdb/chartdb) - Database diagrams editor that allows you to visualize and design your DB with a single query.
-
-## static-site-generator 
-
-- [withastro/astro](https://github.com/withastro/astro) - The web framework for content-driven websites.
-- [nuxt/nuxt](https://github.com/nuxt/nuxt) - The full-stack Vue framework.
 
 ## storybook 
 
