@@ -302,7 +302,7 @@
 - [DTC-Formation/symfony-routing-mgcodeur](https://github.com/DTC-Formation/symfony-routing-mgcodeur) - symfony-routing-mgcodeur created by GitHub Classroom
 - [symfony/symfony](https://github.com/symfony/symfony) - The Symfony PHP framework
 - [amnuts/opcache-gui](https://github.com/amnuts/opcache-gui) - A clean, effective and responsive interface for Zend OPcache
-- [phpmetrics/PhpMetrics](https://github.com/phpmetrics/PhpMetrics) - Beautiful and understandable static analysis tool for PHP
+- [phpmetrics/PhpMetrics](https://github.com/phpmetrics/PhpMetrics) - See which PHP code will hurt you next. One command draws your project as a map of complexity, coupling and maintainability, and fails the build when your architecture drifts.
 - [mpociot/versionable](https://github.com/mpociot/versionable) - Laravel Model versioning made easy
 - [mpociot/laravel-face-auth](https://github.com/mpociot/laravel-face-auth) - Laravel Face authentication
 - [lazychaser/laravel-nestedset](https://github.com/lazychaser/laravel-nestedset) - Effective tree structures in Laravel 4-8
