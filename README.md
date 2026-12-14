@@ -394,6 +394,7 @@
 
 ## TypeScript 
 
+- [pheralb/svgl](https://github.com/pheralb/svgl) - 🧩 A beautiful library with SVG logos. Built with Sveltekit & Tailwind CSS.
 - [phosphor-icons/homepage](https://github.com/phosphor-icons/homepage) - The homepage of Phosphor Icons, a flexible icon family for everyone
 - [Kuina-UI/vue](https://github.com/Kuina-UI/vue) - Free, open-source Vue component library built with Tailwind CSS v4, in light and dark themes
 - [thenavidm/facebook-mcp-cli](https://github.com/thenavidm/facebook-mcp-cli) - Facebook MCP server for Claude Code and AI agents. Posting, scheduling, drafts, Page and post insights, and comment moderation through Meta's official Graph API.
