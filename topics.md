@@ -707,6 +707,7 @@
 - [overtrue/laravel-follow](https://github.com/overtrue/laravel-follow) - :heart: This package helps you to add user based follow system to your model.
 - [Orphail/laravel-ddd](https://github.com/Orphail/laravel-ddd) - Yet another Laravel 10 DDD interpretation
 - [yajra/laravel-datatables-html](https://github.com/yajra/laravel-datatables-html) - Laravel DataTables HTML Builder Plugin
+- [fSchettino/ddd-hexagonal-architecture-laravel](https://github.com/fSchettino/ddd-hexagonal-architecture-laravel) - Domain Driven Design and Hexagonal Architecture example API using Laravel
 - [mpociot/laravel-face-auth](https://github.com/mpociot/laravel-face-auth) - Laravel Face authentication
 - [lazychaser/laravel-nestedset](https://github.com/lazychaser/laravel-nestedset) - Effective tree structures in Laravel 4-8
 - [laravel/telescope](https://github.com/laravel/telescope) - An elegant debug assistant for the Laravel framework.
@@ -946,7 +947,6 @@
 - [DTC-Formation/evaluation-html-css-mgcodeur](https://github.com/DTC-Formation/evaluation-html-css-mgcodeur) - evaluation-html-css-mgcodeur created by GitHub Classroom
 - [unicodeveloper/laravel-emoji](https://github.com/unicodeveloper/laravel-emoji) - :package: :yum: Laravel 5 Package that harnesses the power of PHP 7 unicode features to provide emojis in your laravel app
 - [mgcodeur/php-super-translator](https://github.com/mgcodeur/php-super-translator) - SuperTranslator is a PHP package that allows you to translate text from one language to another using the Google Translate API.
-- [fSchettino/ddd-hexagonal-architecture-laravel](https://github.com/fSchettino/ddd-hexagonal-architecture-laravel) - Domain Driven Design and Hexagonal Architecture example API using Laravel
 - [mgcodeur/super-translator](https://github.com/mgcodeur/super-translator) - Translate text from any language to any language for free using (Google Translate, DeepL, Yandex Translate, Bing Translator)
 - [yllw-digital/laravel-chatgpt-mock-api](https://github.com/yllw-digital/laravel-chatgpt-mock-api) - Generate smart API mocks in Laravel using ChatGPT prompts
 - [DTC-Formation/symfony-routing-mgcodeur](https://github.com/DTC-Formation/symfony-routing-mgcodeur) - symfony-routing-mgcodeur created by GitHub Classroom
@@ -1022,6 +1022,7 @@
 - [rappasoft/laravel-boilerplate](https://github.com/rappasoft/laravel-boilerplate) - The Laravel Boilerplate Project - https://laravel-boilerplate.com
 - [yajra/laravel-datatables-html](https://github.com/yajra/laravel-datatables-html) - Laravel DataTables HTML Builder Plugin
 - [statickidz/php-google-translate-free](https://github.com/statickidz/php-google-translate-free) - PHP class to use the Google Translator API for free.
+- [fSchettino/ddd-hexagonal-architecture-laravel](https://github.com/fSchettino/ddd-hexagonal-architecture-laravel) - Domain Driven Design and Hexagonal Architecture example API using Laravel
 - [symfony/symfony](https://github.com/symfony/symfony) - The Symfony PHP framework
 - [amnuts/opcache-gui](https://github.com/amnuts/opcache-gui) - A clean, effective and responsive interface for Zend OPcache
 - [phpmetrics/PhpMetrics](https://github.com/phpmetrics/PhpMetrics) - See which PHP code will hurt you next. One command draws your project as a map of complexity, coupling and maintainability, and fails the build when your architecture drifts.
