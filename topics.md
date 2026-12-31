@@ -6,6 +6,7 @@
 ## Contents
 
 - [agent](#agent)
+- [agent-skills](#agent-skills)
 - [agents](#agents)
 - [ai](#ai)
 - [ai-agents](#ai-agents)
@@ -153,6 +154,10 @@
 ## agent 
 
 - [PawanOsman/OpenCursor](https://github.com/PawanOsman/OpenCursor) - Open-source Cursor-like AI coding agent for VS Code - agentic chat, multi-provider LLMs (OpenAI, Ollama, llama.cpp), semantic search, and MCP support
+
+## agent-skills 
+
+- [antfu/skills](https://github.com/antfu/skills) - Anthony Fu's curated collection of agent skills.
 
 ## agents 
 
@@ -954,7 +959,6 @@
 - [mpociot/versionable](https://github.com/mpociot/versionable) - Laravel Model versioning made easy
 - [nazonohito51/clean-architecture-sample](https://github.com/nazonohito51/clean-architecture-sample) - Implementation of Clean Architecture by Laravel.
 - [Grafikart/CSS3-Loaders](https://github.com/Grafikart/CSS3-Loaders) - 
-- [Grafikart/Grafikart.fr](https://github.com/Grafikart/Grafikart.fr) - Dépôt pour la nouvelle version de Grafikart.fr
 - [nuxt-modules/apollo](https://github.com/nuxt-modules/apollo) - Nuxt.js module to use Vue-Apollo. The Apollo integration for GraphQL.
 - [tpetry/laravel-query-expressions](https://github.com/tpetry/laravel-query-expressions) - Replace any query raw call with expressions
 - [twitter/the-algorithm-ml](https://github.com/twitter/the-algorithm-ml) - Source code for Twitter's Recommendation Algorithm
@@ -1130,6 +1134,7 @@
 
 ## skills 
 
+- [antfu/skills](https://github.com/antfu/skills) - Anthony Fu's curated collection of agent skills.
 - [formkit/formkit](https://github.com/formkit/formkit) - The form framework for coding agents
 
 ## software 
