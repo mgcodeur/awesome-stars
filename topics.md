@@ -353,7 +353,7 @@
 
 ## design 
 
-- [HatScripts/circle-flags](https://github.com/HatScripts/circle-flags) - A collection of 400+ minimal circular SVG country, state and language flags
+- [HatScripts/circle-flags](https://github.com/HatScripts/circle-flags) - A collection of 790+ minimal circular SVG country, state and language flags
 - [thejano/laravel-domain-driven-design](https://github.com/thejano/laravel-domain-driven-design) - Helps to use domain driven design within Laravel
 
 ## developer-tools 
@@ -635,7 +635,7 @@
 
 ## languages 
 
-- [HatScripts/circle-flags](https://github.com/HatScripts/circle-flags) - A collection of 400+ minimal circular SVG country, state and language flags
+- [HatScripts/circle-flags](https://github.com/HatScripts/circle-flags) - A collection of 790+ minimal circular SVG country, state and language flags
 
 ## laravel 
 
@@ -1080,7 +1080,7 @@
 - [storybookjs/storybook](https://github.com/storybookjs/storybook) - Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation
 - [tiavina-mika/mui-tiptap-editor](https://github.com/tiavina-mika/mui-tiptap-editor) - Tiptap editor with Material UI
 - [meta/docusaurus](https://github.com/meta/docusaurus) - Easy to maintain open source documentation websites.
-- [HatScripts/circle-flags](https://github.com/HatScripts/circle-flags) - A collection of 400+ minimal circular SVG country, state and language flags
+- [HatScripts/circle-flags](https://github.com/HatScripts/circle-flags) - A collection of 790+ minimal circular SVG country, state and language flags
 - [shipshapecode/shepherd](https://github.com/shipshapecode/shepherd) - Guide your users through a tour of your app
 - [sachinchoolur/lightGallery](https://github.com/sachinchoolur/lightGallery) - A customizable, modular, responsive, lightbox gallery plugin.
 - [tabler/tabler-icons](https://github.com/tabler/tabler-icons) - A set of over 7000 free MIT-licensed high-quality SVG icons for you to use in your web projects.
